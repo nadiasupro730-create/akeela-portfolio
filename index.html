@@ -1,0 +1,994 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akeela Mehboob | Mathematician</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --navy: #102548;
+    --blue: #416b9f;
+    --light: #edf3fa;
+    --white: #ffffff;
+    --text: #52647c;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f8fafc;
+    color: var(--navy);
+}
+
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255,255,255,.96);
+    box-shadow: 0 2px 15px #10254810;
+}
+
+nav {
+    height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.logo span {
+    color: #7299ca;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: var(--navy);
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav ul a:hover {
+    color: #7299ca;
+}
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg,#f8fafc,#e5eef8);
+    overflow: hidden;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.eyebrow {
+    color: var(--blue);
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px,6vw,75px);
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: #7299ca;
+    font-style: italic;
+}
+
+.hero p {
+    color: var(--text);
+    line-height: 1.9;
+    font-size: 16px;
+    max-width: 570px;
+}
+
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 23px;
+    background: var(--navy);
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #416b9f;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--navy);
+    color: var(--navy);
+}
+
+.math-art {
+    width: 340px;
+    height: 340px;
+    border-radius: 50%;
+    border: 1px solid #b7cce4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    position: relative;
+    animation: float 5s ease-in-out infinite;
+}
+
+.math-art::before {
+    content: "∑";
+    font-family: 'Playfair Display',serif;
+    font-size: 150px;
+    color: #416b9f;
+}
+
+.math-art::after {
+    content: "π     ∞     ∫";
+    position: absolute;
+    bottom: 35px;
+    font-size: 24px;
+    color: #7299ca;
+    letter-spacing: 10px;
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+section {
+    padding: 90px 0;
+}
+
+.section-title {
+    font-family: 'Playfair Display',serif;
+    font-size: 42px;
+    margin-bottom: 35px;
+}
+
+.section-title span {
+    color: #7299ca;
+    font-style: italic;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 60px;
+}
+
+.about-grid p {
+    color: var(--text);
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin-top: 30px;
+}
+
+.stat h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 30px;
+    color: var(--blue);
+}
+
+.stat p {
+    font-size: 12px;
+}
+
+.dark-section {
+    background: var(--navy);
+    color: white;
+}
+
+.dark-section .section-title span {
+    color: #a8c5e8;
+}
+
+.interest-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+
+.interest-card {
+    padding: 28px;
+    border: 1px solid #ffffff30;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.interest-card:hover {
+    background: #ffffff12;
+    transform: translateY(-5px);
+}
+
+.interest-card h3 {
+    margin: 12px 0;
+}
+
+.interest-card p {
+    color: #bdcadd;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.interest-icon {
+    font-size: 30px;
+    color: #a8c5e8;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: white;
+    border: 1px solid #e3eaf2;
+    padding: 30px;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px #10254815;
+}
+
+.project-number {
+    color: #7299ca;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.project-card h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 22px;
+    margin: 15px 0;
+}
+
+.project-card p {
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.tags {
+    margin-top: 20px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.tags span {
+    background: #edf3fa;
+    color: #416b9f;
+    padding: 6px 11px;
+    font-size: 11px;
+    border-radius: 20px;
+}
+
+.timeline {
+    border-left: 2px solid #a7bfdc;
+    padding-left: 30px;
+}
+
+.timeline-item {
+    margin-bottom: 35px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    background: #416b9f;
+    border-radius: 50%;
+    position: absolute;
+    left: -37px;
+    top: 7px;
+}
+
+.timeline-item h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.timeline-item p {
+    color: var(--text);
+    line-height: 1.8;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.skill {
+    padding: 13px 20px;
+    background: white;
+    border: 1px solid #dce6f1;
+    border-radius: 4px;
+    color: #416b9f;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.skill:hover {
+    background: var(--navy);
+    color: white;
+}
+
+.achievements {
+    background: #edf3fa;
+}
+
+.achievement-list {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+}
+
+.achievement {
+    background: white;
+    padding: 20px;
+    border-left: 3px solid #7299ca;
+    line-height: 1.7;
+}
+
+.achievement h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.achievement p {
+    color: var(--text);
+    font-size: 13px;
+}
+
+.contact {
+    text-align: center;
+    background: linear-gradient(120deg,#102548,#244a79);
+    color: white;
+}
+
+.contact .section-title span {
+    color: #a8c5e8;
+}
+
+.contact p {
+    color: #bdcadd;
+    margin-bottom: 25px;
+}
+
+.contact a {
+    color: #d5e5f8;
+    text-decoration: none;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+footer {
+    padding: 25px;
+    background: #0b1b32;
+    color: #aabbd1;
+    text-align: center;
+    font-size: 13px;
+}
+
+.menu-btn {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 25px;
+    color: var(--navy);
+}
+
+@media(max-width:800px) {
+    .hero-content,.about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 70px 0;
+    }
+
+    .math-art {
+        width: 260px;
+        height: 260px;
+    }
+
+    .math-art::before {
+        font-size: 110px;
+    }
+
+    .interest-grid,.project-grid,.achievement-list {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    nav ul.show {
+        display: flex;
+    }
+}
+
+@media(max-width:450px) {
+    .section-title {
+        font-size: 33px;
+    }
+
+    .stats {
+        gap: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav class="container">
+    <a href="#home" class="logo">AM<span>.</span></a>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <ul id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+<div class="container hero-content">
+
+    <div>
+        <div class="eyebrow">MATHEMATICS · RESEARCH · DATA SCIENCE</div>
+
+        <h1>
+            Exploring the<br>
+            <span>Language of</span><br>
+            Mathematics.
+        </h1>
+
+        <p>
+            Hello! I'm <b>Akeela Mehboob</b>, a Mathematics undergraduate
+            at Sukkur IBA University, Pakistan. I am passionate about
+            Applied Mathematics, Mathematical Modelling and Machine Learning.
+        </p>
+
+        <div class="buttons">
+            <a href="#projects" class="btn">Explore My Work ↗</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+    </div>
+
+    <div class="math-art"></div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+
+    <div class="eyebrow">01 — ABOUT ME</div>
+
+    <div class="about-grid">
+
+        <h2 class="section-title">
+            Curiosity Meets<br>
+            <span>Mathematics.</span>
+        </h2>
+
+        <div>
+            <p>
+                I am a Mathematics undergraduate at Sukkur IBA University,
+                Pakistan, with a strong interest in Applied Mathematics
+                and Mathematical Modelling.
+            </p>
+
+            <p>
+                My final-year research focuses on Dynamical Modeling of
+                ECG-Derived Temporal Features Using SINDy with Lasso
+                Regression and STLSQ.
+            </p>
+
+            <p>
+                My academic interests connect mathematical theory,
+                differential equations, numerical analysis, machine
+                learning and real-world applications.
+            </p>
+
+            <div class="stats">
+
+                <div class="stat">
+                    <h3>2.66</h3>
+                    <p>CGPA / 4.00</p>
+                </div>
+
+                <div class="stat">
+                    <h3>2023</h3>
+                    <p>BS Mathematics Started</p>
+                </div>
+
+                <div class="stat">
+                    <h3>B2</h3>
+                    <p>English Level</p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- RESEARCH -->
+<section class="dark-section" id="research">
+<div class="container">
+
+    <div class="eyebrow" style="color:#a8c5e8">
+        02 — RESEARCH INTERESTS
+    </div>
+
+    <h2 class="section-title">
+        Areas of <span>Interest.</span>
+    </h2>
+
+    <div class="interest-grid">
+
+        <div class="interest-card">
+            <div class="interest-icon">∫</div>
+            <h3>Applied Mathematics</h3>
+            <p>
+                Applying mathematical techniques to understand
+                scientific and practical problems.
+            </p>
+        </div>
+
+        <div class="interest-card">
+            <div class="interest-icon">∞</div>
+            <h3>Dynamical Systems</h3>
+            <p>
+                Exploring system behaviour through differential
+                equations and mathematical modelling.
+            </p>
+        </div>
+
+        <div class="interest-card">
+            <div class="interest-icon">Σ</div>
+            <h3>Numerical Analysis</h3>
+            <p>
+                Computational methods for mathematical problems
+                and scientific applications.
+            </p>
+        </div>
+
+        <div class="interest-card">
+            <div class="interest-icon">⌘</div>
+            <h3>Machine Learning & Data Science</h3>
+            <p>
+                Using data-driven approaches, statistical learning
+                and predictive modelling.
+            </p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<div class="container">
+
+    <div class="eyebrow">03 — MY WORK</div>
+
+    <h2 class="section-title">
+        Academic <span>Projects.</span>
+    </h2>
+
+    <div class="project-grid">
+
+        <div class="project-card">
+            <div class="project-number">PROJECT 01 · FINAL YEAR RESEARCH</div>
+
+            <h3>Dynamical Modeling of ECG-Derived Temporal Features</h3>
+
+            <p>
+                Researching data-driven discovery of cardiac dynamics
+                from ECG signals using SINDy with Lasso regression
+                and STLSQ for sparse model identification.
+            </p>
+
+            <div class="tags">
+                <span>Python</span>
+                <span>SINDy</span>
+                <span>Lasso</span>
+                <span>STLSQ</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-number">PROJECT 02 · MACHINE LEARNING</div>
+
+            <h3>Loan Approval Prediction Using ANN</h3>
+
+            <p>
+                Developed an Artificial Neural Network using
+                TensorFlow/Keras, achieving 96.5% test accuracy
+                and 0.953 F1-score.
+            </p>
+
+            <div class="tags">
+                <span>Python</span>
+                <span>TensorFlow</span>
+                <span>Keras</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-number">PROJECT 03 · GRAPH THEORY</div>
+
+            <h3>Identifying Critical Roads in Urban Road Networks</h3>
+
+            <p>
+                Developed a Python/NetworkX graph-theoretic model
+                to simulate traffic congestion cascades and rank
+                critical bottlenecks using a hybrid centrality algorithm.
+            </p>
+
+            <div class="tags">
+                <span>Python</span>
+                <span>NetworkX</span>
+                <span>Graph Theory</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-number">PROJECT 04 · DATA SCIENCE</div>
+
+            <h3>Recipe Classification: Muffin vs Cupcake</h3>
+
+            <p>
+                Built Decision Tree, Random Forest and SVM models
+                for recipe classification. Random Forest performed best.
+            </p>
+
+            <div class="tags">
+                <span>Scikit-learn</span>
+                <span>Machine Learning</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-number">PROJECT 05 · C++</div>
+
+            <h3>Shop Management System</h3>
+
+            <p>
+                Developed a C++ shop management system with
+                add, delete and update functionalities for inventory.
+            </p>
+
+            <div class="tags">
+                <span>C++</span>
+                <span>Programming</span>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section style="background:#edf3fa" id="experience">
+<div class="container">
+
+    <div class="eyebrow">04 — EXPERIENCE & LEADERSHIP</div>
+
+    <h2 class="section-title">
+        My <span>Journey.</span>
+    </h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <h3>Machine Learning Intern — ARCH Technologies</h3>
+            <p>
+                Data preprocessing, feature engineering and
+                predictive modelling using Python.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Executive Member — Mathematics Academic Society</h3>
+            <p>
+                Co-organized mathematics awareness events
+                and managed academic society projects.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>IYMC Ambassador — Sukkur Region</h3>
+            <p>
+                Organizing mathematics workshops for
+                underserved students.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>IOY Ambassador & IYC14 Delegate</h3>
+            <p>
+                Selected as an Official IOY Ambassador to represent
+                Pakistan globally and chosen as an IYC14 Delegate
+                in New York City.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Academic Volunteering</h3>
+            <p>
+                Participated in Fibonacci Sequence Day, Phi Day
+                Celebration and STS PST recruitment test volunteering.
+            </p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+<div class="container">
+
+    <div class="eyebrow">05 — EDUCATION</div>
+
+    <h2 class="section-title">
+        Academic <span>Background.</span>
+    </h2>
+
+    <div class="project-card">
+        <div class="project-number">AUGUST 2023 — PRESENT</div>
+
+        <h3>Bachelor of Science in Mathematics</h3>
+
+        <p><b>Sukkur IBA University, Pakistan</b></p>
+
+        <p style="margin-top:15px">
+            Major Coursework:
+            Linear Algebra I & II, Probability & Statistics,
+            Numerical Analysis I & II, PDEs/ODEs, Functional
+            and Real Analysis, Combinatorial Mathematics,
+            Machine Learning, Data Science and Python.
+        </p>
+    </div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section style="background:#edf3fa" id="skills">
+<div class="container">
+
+    <div class="eyebrow">06 — TECHNICAL SKILLS</div>
+
+    <h2 class="section-title">
+        Tools & <span>Skills.</span>
+    </h2>
+
+    <div class="skills">
+        <div class="skill">Python</div>
+        <div class="skill">NumPy</div>
+        <div class="skill">Pandas</div>
+        <div class="skill">Matplotlib</div>
+        <div class="skill">Scikit-learn</div>
+        <div class="skill">TensorFlow</div>
+        <div class="skill">Keras</div>
+        <div class="skill">C++</div>
+        <div class="skill">Data Visualization</div>
+        <div class="skill">Exploratory Data Analysis</div>
+        <div class="skill">Predictive Modelling</div>
+        <div class="skill">Research Analysis</div>
+    </div>
+
+</div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="achievements" id="achievements">
+<div class="container">
+
+    <div class="eyebrow">07 — ACHIEVEMENTS</div>
+
+    <h2 class="section-title">
+        Awards & <span>Recognition.</span>
+    </h2>
+
+    <div class="achievement-list">
+
+        <div class="achievement">
+            <h3>International Youth Mathematics Olympiad</h3>
+            <p>Participated in a global mathematics competition.</p>
+        </div>
+
+        <div class="achievement">
+            <h3>Global Logic & Reasoning Competition</h3>
+            <p>Recognized as a finalist.</p>
+        </div>
+
+        <div class="achievement">
+            <h3>International Machine Learning Competition 2026</h3>
+            <p>Qualified for the Pre-Final Round.</p>
+        </div>
+
+        <div class="achievement">
+            <h3>International Linguistics Challenge 2025</h3>
+            <p>Qualified for the Pre-Final Round.</p>
+        </div>
+
+        <div class="achievement">
+            <h3>International Physics Competition 2025</h3>
+            <p>Represented Pakistan and Sukkur IBA University.</p>
+        </div>
+
+        <div class="achievement">
+            <h3>IEEE Workshop & STEM Fest</h3>
+            <p>Participated in technical and STEM activities.</p>
+        </div>
+
+        <div class="achievement">
+            <h3>WordPress Workshop</h3>
+            <p>Training in web development and content management.</p>
+        </div>
+
+        <div class="achievement">
+            <h3>N8N Chatbot Lab Masterclass</h3>
+            <p>Participated in chatbot development and automation training.</p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<div class="container">
+
+    <div class="eyebrow" style="color:#a8c5e8">
+        LET'S CONNECT
+    </div>
+
+    <h2 class="section-title">
+        Let's Explore <span>Ideas Together.</span>
+    </h2>
+
+    <p>
+        Interested in mathematics, research opportunities
+        or academic collaboration? Feel free to contact me.
+    </p>
+
+    <p>
+        <a href="mailto:akeelachanna@gmail.com">
+            akeelachanna@gmail.com
+        </a>
+    </p>
+
+    <div class="contact-links">
+
+        <a href="https://www.linkedin.com/in/akeela-channa-mathmatician"
+           target="_blank">
+           LinkedIn ↗
+        </a>
+
+        <a href="https://github.com/akeelachanna"
+           target="_blank">
+           GitHub ↗
+        </a>
+
+        <a href="tel:+923150817810">
+           Phone ↗
+        </a>
+
+    </div>
+
+</div>
+</section>
+
+<footer>
+    © 2026 Akeela Mehboob | Mathematics & Research Portfolio
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("show");
+}
+
+document.querySelectorAll("#navLinks a").forEach(link => {
+    link.addEventListener("click", () => {
+        document.getElementById("navLinks").classList.remove("show");
+    });
+});
+</script>
+
+</body>
+</html>
